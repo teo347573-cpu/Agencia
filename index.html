@@ -8,45 +8,43 @@
 </head>
 <body>
     <main> 
-        <form> 
-            <h1> Mi Agencia Web </h1>
-            <p class="p1"> Recibimos tu idea, creamos tu sitio </p>
-
-            <p class="p2"> en construcción - Versión Inicial  </p>
+        <form action="https://formspree.io/f/mwlbabbp" method="POST"> 
+            <h1 id="titulo"> Mi Agencia Web </h1>
+            <p class="p1" id="subtitulo"> Recibimos tu idea, creamos tu sitio </p>
+            <p class="p2" id="estado"> en construcción - Versión Inicial  </p>
 
 
             <div class="form-caja">
+                <button type="button" id="btn-idioma" class="buttom2">EN</button>
 
-            <h2> Nombre del cliente </h2>
-            <input type="text" placeholder="Ej. Laura Gómez" requirded requirde> 
-            
-            <h2> Correo electrónico </h2>
-            <input type="email" placeholder="Ejemplo@gmail.com" requirded requirde> 
+            <h2 id="lbl-nombre"> Nombre del cliente </h2>
+            <input type="text" id="input-nombre" name="nombre" placeholder="Ej. Laura Gómez" required>            
+            <h2 id="lbl-correo"> Correo electrónico </h2>
+            <input type="email" id="input-correo" name="correo" placeholder="Ejemplo@gmail.com" required> 
 
-            <h2> Tipo de proyecto </h2>
-            <select>
-            <option> Página Web / Landing Page </option>
-            <option> Sitio Web Corporativo / Negocio </option>
-            <option> Portafolio Personal o Creativo </option>
-            <option> Tienda Online / E-commerce </option>
-            <option> Blog o Página de Contenido  </option>
-            <option> Rediseño de Página Existente </option>
-            <option> Otra idea / Personalizado </option>
+            <h2 id="lbl-tipo"> Tipo de proyecto </h2>
+            <select name="tipo_proyecto" id="select-tipo">
+            <option value="landing"> Página Web / Landing Page </option>
+            <option value="corporativo"> Sitio Web Corporativo / Negocio </option>
+            <option value="portafolio"> Portafolio Personal o Creativo </option>
+            <option value="tienda"> Tienda Online / E-commerce </option>
+            <option value="blog"> Blog o Página de Contenido  </option>
+            <option value="rediseno"> Rediseño de Página Existente </option>
+            <option value="otro"> Otra idea / Personalizado </option>
             </select>
 
-            <h2> ¿Qué página o idea necesitas? </h2>
-            <textarea placeholder="Cuéntanos brevemente qué necesitas para tu negocio..."></textarea>
-
-            <input type="submit" value="Enviar solicitud" class="bottom"> 
+            <h2 id="lbl-desc"> ¿Qué página o idea necesitas? </h2>
+            <textarea id="input-desc" name="descripcion" placeholder="Cuéntanos brevemente qué necesitas para tu negocio..."></textarea>
+            <input type="submit" id="btn-enviar" value="Enviar solicitud" class="bottom">
         
-            <p class="pe2"> 
-                Tu solicitud será asignada a uno de nuestros desarrolladores. 
-            </p>
+            <p class="pe2" id="nota-revision"> Reviso cada solicitud personalmente y te respondo por correo. </p>
 
-            <p class="pe"> © Mi Agencia Web </p> 
+            <p class="pe" id="footer-copy"> © Mi Agencia Web </p> 
+            
             </div>
 
         </form>
     </main>
+    <script src="app.js"></script>
 </body>
 </html>        
